@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Мой профиль</title>
+</head>
+<body>
+    <nav>
+        <a href="/">Главная</a>
+        <a href="/add_post">Новый пост</a>
+        <a href="/logout/">Выйти</a>
+    </nav>
+    
+    <h1>Мой профиль</h1>
+    <p>Имя: {{ user[1] }}</p>
+    <p>Email: {{ user[2] }}</p>
+    
+    <h2>Мои посты</h2>
+    {% for post in posts %}
+        <div class="post">
+            <h3>{{ post[1] }}</h3>
+            <p>{{ post[2] }}</p>
+            <hr>
+        </div>
+    {% endfor %}
+</body>
+</html>
